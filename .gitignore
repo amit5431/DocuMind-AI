@@ -1,0 +1,21 @@
+# Environment
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data
+data/uploads/*
+data/indexes/*
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

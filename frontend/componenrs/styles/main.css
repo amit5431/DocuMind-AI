@@ -1,0 +1,19 @@
+.upload-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.upload-card h2 {
+    color: #172033;
+    font-size: 24px;
+}
+
+.upload-info {
+    background: #edf4ff;
+    padding: 14px;
+    border-radius: 10px;
+    color: #2456a6;
+}
